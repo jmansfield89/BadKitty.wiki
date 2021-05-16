@@ -5,7 +5,7 @@ Welcome to the BadKitty wiki!
     b) if camera determines it's a cat, point spray bottle at it and spray the cat
 
 ## DESIGN
-### Required Hardware:
+### Required Hardware
     a) rPi
     b) Arduino - battery pack required to power?
     c) camera - will I need multiple to triangulate correct position of cat?
@@ -19,6 +19,7 @@ Welcome to the BadKitty wiki!
     c) https://github.com/cmoon4/backyard_birdbot
     d) https://www.reddit.com/r/MachineLearning/comments/jthxui/p_chasing_intruding_cats_from_your_home_with/
     e) https://youtu.be/1A-Nf3QIJjM
+         i) Used image recognition to lock cat door when cat tried entering home w/ dead rodent in mouth.
     f) https://github.com/kYroL01/ConvNet
          i) A convolutional neural network for image recognition
     g) https://github.com/gagolucasm/Classify-Real-Time-Desktop
