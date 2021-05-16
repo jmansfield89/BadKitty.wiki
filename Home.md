@@ -20,14 +20,3 @@ Welcome to the BadKitty wiki!
 
 
 ## TESTING
-
-
-
-
-
-
-
- SCHEDULE
-   a) Determine if position can be found using only one camera
-   b) Write code for training the camera(s) to recognize our cats.
-   c) 
