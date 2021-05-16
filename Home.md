@@ -13,6 +13,13 @@ Welcome to the BadKitty wiki!
   e) mechanism to rotate spray bottle to correct position <br>
   f) mechanism to pull spray bottle trigger <br>
 
+### Research
+  a) https://www.tomshardware.com/how-to/raspberry-pi-facial-recognition#xenforo-comments-3654755
+  b) https://github.com/carolinedunn/facial_recognition/blob/main/facial_req.py
+  c) https://github.com/cmoon4/backyard_birdbot
+  d) https://www.reddit.com/r/MachineLearning/comments/jthxui/p_chasing_intruding_cats_from_your_home_with/
+  e) https://youtu.be/1A-Nf3QIJjM
+
 ## DATA COLLECTION
 
 
